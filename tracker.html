@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <head>
+    <style>
+        .project-info {
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+</head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<button onclick="downloadPDF()" class="btn-download">
+    Download Expense Report(make sure every time downlod pdf before refresh) (PDF)
+</button>
+<body>
+<body>
+
+
+    
+<div class="container">
+    <h1>Smart Expense Tracker</h1>
+
+    <div class="form">
+        <input type="text" id="desc" placeholder="Expense Description">
+        <input type="number" id="amount" placeholder="Amount">
+        
+        <select id="category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Other</option>
+        </select>
+
+        <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <h2>📊 Expense List</h2>
+    <ul id="list"></ul>
+
+    <h2>📈 Monthly Summary</h2>
+    <p id="total"></p>
+    <p id="suggestion"></p>
+<div id="chartContainer"> </div>
+    <canvas id="chart"></canvas>
+     </div>
+
+</div>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="tracker.css">
+<script src="tracker.js"></script>
+</body>
+        <div class="credits">
+    <p class="name">Created By: @Aditya Yadav</p>
+
+<p class="skills">Aditya's Skills: HTML, CSS, JavaScript, UI Design, Glass Effects</p>
+ <p class="skills">Sravani's Skills: HTML, CSS, About Color</p>
+
+ <p class="idea">Idea Credits: @Aditya Yadav & @Sravani Koneti</p>
+</div>
+</html>
